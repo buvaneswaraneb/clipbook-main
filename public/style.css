@@ -74,4 +74,10 @@ button:hover {
 button:active {
     background-color: #003d82;
 }
+#text-area {
+    min-height: 100px;
+}
+#text{
+    font-color: #333;
+}
 
